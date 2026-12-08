@@ -10,7 +10,7 @@ Urgency Contact: sirasit.lo@kmitl.ac.th
 ## Course Outlines
 |Week| Date | Lecture Slides|Lab Sheet|
 |---|---|---|---|
-|Week 01| 08/12/2026 | [Week1_Introduction](https://github.com/noswolf/BDS/blob/main/2026/slides/BDS_Week1.pdf)  | [Lab1_Databricks Free Edition](https://github.com/noswolf/BDS/blob/main/2026/slides/BDS_Lab1_student.ipynb) |
+|Week 01| 08/12/2026 | [Week1_Introduction](https://github.com/noswolf/BDS/blob/main/2026/slides/BDS_Week1.pdf)  | [Lab1_Databricks Free Edition](https://github.com/noswolf/BDS/blob/main/2026/labs/BDS_Lab1_student.ipynb) |
 |Week 02| 15/12/2026 | - | - |   
 |Week 03| 22/12/2026 | - | - | 
 |Week 04| - | - | - |     
